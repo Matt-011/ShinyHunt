@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link rel="stylesheet" href="css/estilo.css">
+
+</head>
+
+<body>
+    <header class="navbar">
+
+        <div class="logo">
+            <img src="gifs/shiny-charizard-fire.gif">
+        </div>
+
+        <nav>
+            <ul class="menu">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">My Collection</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="container">
+        <div class="card">
+
+            <h2>TOTODILE</h2>
+
+            <img id="foto" src="gifs/totodile.gif" class="pokemon">
+
+            <div class="contador">
+
+                <button onclick="diminuir()">-</button>
+
+                <span id="numero">0</span>
+
+                <button onclick="aumentar()">+</button>
+
+            </div>
+
+            <button class="reset" onclick="resetar()">Resetar</button>
+
+        </div>
+    </div>
+
+    <script>
+        let numero = 150;
+
+        function atualizar() {
+            document.getElementById("numero").innerText = numero;
+        }
+
+        function aumentar() {
+            numero++;
+            atualizar();
+        }
+
+        function diminuir() {
+            numero--;
+            if(numero < 0){
+                numero = 0;
+            }
+            atualizar();
+        }
+
+        function resetar() {
+            numero = 0;
+            atualizar();
+        }
+
+        //nn pode ser negativo
+    </script>
+</body>
+
+</html>
